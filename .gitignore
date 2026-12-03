@@ -33,6 +33,9 @@ settings.json
 /tests/test_server_license.py
 /android-keygen/
 
+# Local tests
+/tests/
+
 # Generated licenses, signing keys, and certificates
 *.lic
 *.license
