@@ -1,0 +1,49 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Build and packaged output
+build/
+dist/
+*.egg-info/
+
+# Local editor and preview files
+.vscode/
+.idea/
+.ui-backup/
+.ui-preview/
+
+# Local application settings and logs
+settings.json
+*.log
+
+# Project licensing implementation and generators
+/licensing.py
+/license_keygen.py
+/tests/test_licensing.py
+/tests/test_server_license.py
+/android-keygen/
+
+# Generated licenses, signing keys, and certificates
+*.lic
+*.license
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
